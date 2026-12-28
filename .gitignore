@@ -1,0 +1,3 @@
+*.zip
+# Exported lists contain personal health data.
+*.json
